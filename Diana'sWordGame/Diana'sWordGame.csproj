@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+    <ApplicationIcon>DianasWordGame.ico</ApplicationIcon>
+    <RootNamespace>DianasWordGame</RootNamespace>
+    <AssemblyName>DianasWordGame</AssemblyName>
+    <Product>Diana's Word Game</Product>
+    <Title>Diana's Word Game</Title>
+  </PropertyGroup>
+
+</Project>
