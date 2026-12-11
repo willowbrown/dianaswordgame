@@ -259,7 +259,7 @@ public sealed class MainForm : Form
         FillColumn(_defCol, _pairs.Concat(decoys).OrderBy(_ => _rng.Next()).Select(p => MakeTile(p.Definition, Side.Definition, p.Word)));
 
         _msg.Text = decoys.Count > 0
-            ? $"Watch out: {decoys.Count} definition{(decoys.Count > 1 ? "s" : "")} match nothing!"
+            ? (decoys.Count > 1 ? $"Watch out: {decoys.Count} definitions match nothing!" : "Watch out: 1 definition matches nothing!")
             : "Match each word to its meaning.";
         UpdateHud();
         _clock.Start();

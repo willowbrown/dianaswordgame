@@ -15,7 +15,7 @@
 ; installing, updating and uninstalling never touch.
 
 #define MyAppName "Diana's Word Game"
-#define MyAppVersion "1.0"
+#define MyAppVersion "1.1"
 #define MyAppPublisher "WilBrown Creative"
 #define MyAppURL "https://wilbrown.net/dianaswordgame/"
 #define MyAppExeName "DianasWordGame.exe"
