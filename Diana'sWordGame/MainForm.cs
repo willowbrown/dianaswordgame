@@ -200,7 +200,9 @@ public sealed class MainForm : Form
     private void NewGame()
     {
         _levelNo = 1; _score_ = 0; _streak_ = 0; _lives_ = StartingLives; _hints = 2;
-        _used.Clear();
+        // Keep the words from the previous game marked as used, so a new game
+        // deals fresh words. If the bank runs low, PickWords recycles them.
+        if (_used.Count > WordBank.All.Count - 40) _used.Clear();
         StartLevel();
     }
 
